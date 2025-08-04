@@ -98,64 +98,68 @@ Just remove the space and put your domain/acocount name into yourdomain and it w
 
 ## Customization via `settings.php` (Do not edit here as they will not do anything)
 
+> Do not edit these in the README — edit your actual `settings.php` file.
+
 ```php
 return [
-    'image_folder'    => __DIR__ . '/../images/',  // Folder with main images (make sure to name artist__example.png using 2 underscores not just 1)
+    'image_folder'    => __DIR__ . '/../images/',
     'fallback_folder' => __DIR__ . '/../fallback_images/',
-    'fallback_image'  => __DIR__ . '/../fallback_images/artistname__fallback.png', // Full path fallback image(in artistname put credits if you wish to credit)
-    'font_path'       => __DIR__ . '/../fonts/OpenSans-Regular.ttf', //You can download and use any font just rename it
-    'output_width'    => 300,   // Output image width in pixels
-    'output_height'   => 300,       // Output image height in pixels
-    'font_size'       => 12,        // Font size for artist credit
-    'text_padding'    => 10,        // Padding from edges for text
-    'text_angle'      => 0,         // Angle of text (0 for horizontal)
-    'text_position'   => 'bottom-left', // options: top-left, top-right, bottom-left, bottom-right, center
-    'cache_ttl'       => 900,           // Cache duration in seconds (15 minutes)
-    'fallback_credit' => '',            // Optional: leave blank to extract from fallback filename
-    'delimiter'       => '__',          // Set your own separator
-    'font_color'      => [255, 255, 255], // Text color as RGB array (white)
-    'shadow_color'    => [0, 0, 0],       // Shadow color as RGB array (black)
+    'fallback_image'  => __DIR__ . '/../fallback_images/artistname__fallback.png',
+    'font_path'       => __DIR__ . '/../fonts/OpenSans-Regular.ttf',
+    'output_width'    => 300,
+    'output_height'   => 300,
+    'font_size'       => 12,
+    'text_padding'    => 10,
+    'text_angle'      => 0,
+    'text_position'   => 'bottom-left',
+    'cache_ttl'       => 900,
+    'fallback_credit' => '',
+    'delimiter'       => '__',
+    'font_color'      => [255, 255, 255],
+    'shadow_color'    => [0, 0, 0],
+];
+```
 
+---
 
-Clean-Up & Tips
+## Clean-Up & Tips
 
-    Don't upload unnecessary files (like .zip, .git, .DS_Store)
+- Don't upload unnecessary files (like `.zip`, `.git`, `.DS_Store`)  
+- Make sure `/cache/` is writable — it will auto-create if missing  
+- Rename `random-art.php` if you want, just update your links  
+- To test the fallback, temporarily rename your `/images/` folder  
+- You can log PHP errors by creating a writable `error.log` file in `/htdocs/`
 
-    Keep /cache writable. If it's missing, the script will auto-create it.
+---
 
-    You can rename random-art-showcase.php for branding (just update links).
+## Artist Credits
 
-    To test if your fallback image and credits are working correctly, change the name of your images folder temporarily and see what the fallback image is.
+This script automatically gives credit based on the image filename.  
+Use your own art, or collaborate and credit friends!
 
-    You can log and see the errors by creating a error.log file in the htdocs folder where random-art-showcase.php is
+---
 
+## Author
 
-Artist Credits
-
-This script automatically gives credit to the filename's artist.
-Add your own artwork or include credit for friends and collaborators!
-
-
-Author
-
-Made by Dylan Norris
+**Made by Dylan Norris**  
 This project was built to teach, inspire, and be remixable.
 
+---
 
-Coming Soon
+## Coming Soon
 
-    Glow effects, stroke outlines
+- Glow effects  
+- Stroke outlines  
+- Auto drop shadows  
+- Custom text box styles  
+- Rotation or animation presets  
+- Drag & drop image uploader
 
-    Auto drop shadow
+---
 
-    Custom text box styles
+## License
 
-    Rotation or animation presets
+This project is licensed under the **MIT License**.
 
-    Drag & drop image uploader
-
-
-License
-
-This project is free to use under the MIT License.
-Font: Open Sans (Apache License)
+**Font:** [Open Sans](https://fonts.google.com/specimen/Open+Sans)  
+**Example Images:** [www.Pexels.com](https://www.pexels.com/)
