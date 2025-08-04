@@ -22,12 +22,12 @@ A fully customizable PHP image randomizer that displays artwork with automatic a
 
 ## Folder Structure
 
-/images/ # Your artwork files go here
-/fallback_images/ # A single fallback image used if no art is found
-/fonts/ # Your TTF font(s)
-/cache/ # Automatically generated for cached output
-settings.php # Customize dimensions, text style, image folders, etc.
-random-art.php # Main script to call in your BBCode or embed
+- /images/ # Your artwork files go here
+- /fallback_images/ # A single fallback image used if no art is found
+- /fonts/ # Your TTF font(s)
+- /cache/ # Automatically generated for cached output
+- settings.php # Customize dimensions, text style, image folders, etc.
+- random-art.php # Main script to call in your BBCode or embed
 
 
 ---
@@ -60,12 +60,12 @@ random-art.php # Main script to call in your BBCode or embed
 - Upload all extracted files and folders (maintaining structure!)
 - Your files should be arranged like:
 
-/htdocs/
-├── random-art.php
-├── /images/
-├── /fallback_images/
-├── /fonts/
-└── settings.php
+- /htdocs/
+- ├── random-art.php
+- ├── /images/
+- ├── /fallback_images/
+- ├── /fonts/
+- └── settings.php
 
 settings.php and random-art.php should be the only files directly in the htdocs folder. (you can delete anything else)
 Don't worry about the cache folder it will automatically be created
@@ -129,15 +129,19 @@ Clean-Up & Tips
 
     You can log and see the errors by creating a error.log file in the htdocs folder where random-art-showcase.php is
 
+
 Artist Credits
 
 This script automatically gives credit to the filename's artist.
 Add your own artwork or include credit for friends and collaborators!
 
+
 Author
 
 Made by Dylan Norris
 This project was built to teach, inspire, and be remixable.
+
+
 Coming Soon
 
     Glow effects, stroke outlines
@@ -149,6 +153,7 @@ Coming Soon
     Rotation or animation presets
 
     Drag & drop image uploader
+
 
 License
 
